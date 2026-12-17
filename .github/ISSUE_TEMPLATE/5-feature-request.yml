@@ -1,0 +1,20 @@
+name: 功能建議
+description: 想要的新功能、新場景或改進
+title: "[許願] "
+labels: ["許願"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        送出前先搜尋看看有沒有人許過一樣的願望；有的話在那則 issue 按 👍，按的人越多越容易排進來。
+  - type: textarea
+    id: want
+    attributes:
+      label: 想要什麼
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: 會怎麼用到
+      description: 用在什麼情況、現在不方便的地方

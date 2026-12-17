@@ -1,0 +1,28 @@
+name: 場景問題
+description: 背景缺物件、圖片錯位、角色站的位置不對
+title: "[場景] "
+labels: ["場景", "待確認"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        場景的狀態可以在[場景清單](https://github.com/AndyWang505/maple-atelier-feedback/blob/main/data/scenes.csv)查到。
+        **Issue 是公開的，請不要貼個人資料。**
+  - type: input
+    id: scene
+    attributes:
+      label: 場景名稱
+      placeholder: 例如：弓箭手村／市集
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: 哪裡不對
+    validations:
+      required: true
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: 截圖
+      description: 網站的截圖；有遊戲裡同一個位置的截圖更好

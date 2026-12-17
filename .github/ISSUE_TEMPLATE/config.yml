@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 已知問題與時裝道具清單
+    url: https://github.com/AndyWang505/maple-atelier-feedback/blob/main/docs/known-issues.md
+    about: 回報前先看看問題是不是已經列在上面

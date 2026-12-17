@@ -1,0 +1,44 @@
+name: 網站錯誤
+description: 頁面打不開、按鈕沒反應、存檔失敗、版面跑掉
+title: "[錯誤] "
+labels: ["網站錯誤", "待確認"]
+body:
+  - type: markdown
+    attributes:
+      value: "**Issue 是公開的，請不要貼個人資料；截圖前請遮掉右上角的帳號名稱與頭貼。**"
+  - type: input
+    id: page
+    attributes:
+      label: 哪一頁
+      placeholder: 例如：試衣間、我的衣櫃、某個搭配的網址
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 怎麼發生的
+      description: 依序寫下做了什麼，以及看到什麼
+      placeholder: |
+        1. 打開我的衣櫃
+        2. 按搭配右上角的 ⋯
+        3. 選單沒有出現
+    validations:
+      required: true
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: 截圖
+  - type: dropdown
+    id: device
+    attributes:
+      label: 裝置
+      options: [電腦, 手機, 平板]
+    validations:
+      required: true
+  - type: dropdown
+    id: browser
+    attributes:
+      label: 瀏覽器
+      options: [Chrome, Edge, Safari, Firefox, 其他]
+    validations:
+      required: true
