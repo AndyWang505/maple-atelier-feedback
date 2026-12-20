@@ -21,4 +21,4 @@
 | 有問題 | 已知有狀況，例如背景缺物件、圖片錯位、角色站的位置不對 |
 | 已下架 | 已經從試衣間移除；用過這個場景的搭配會改顯示其他場景 |
 
-場景有問題或想要新場景，請用[場景問題](../../../issues/new?template=2-scene.yml)或[功能建議](../../../issues/new?template=5-feature-request.yml)表單。
+場景有問題或想要新場景，請用[顯示問題](../../../issues/new?template=1-item-display.yml)或[功能建議](../../../issues/new?template=5-feature-request.yml)表單。
