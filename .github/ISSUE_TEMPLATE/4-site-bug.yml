@@ -6,11 +6,16 @@ body:
   - type: markdown
     attributes:
       value: "**Issue 是公開的，請不要貼個人資料；截圖前請遮掉右上角的帳號名稱與頭貼。**"
-  - type: input
-    id: page
+  - type: dropdown
+    id: category
     attributes:
-      label: 哪一頁
-      placeholder: 例如：試衣間、我的衣櫃、某個搭配的網址
+      label: 分類
+      options:
+        - 試衣間
+        - 登入與登錄角色
+        - 衣櫃與儲存
+        - 探索與分享
+        - 其他
     validations:
       required: true
   - type: textarea

@@ -7,6 +7,16 @@ body:
     attributes:
       value: |
         送出前先搜尋看看有沒有人許過一樣的願望；有的話在那則 issue 按 👍，按的人越多越容易排進來。
+  - type: dropdown
+    id: category
+    attributes:
+      label: 分類
+      options:
+        - 新功能
+        - 新場景
+        - 改善現有功能
+    validations:
+      required: true
   - type: textarea
     id: want
     attributes:

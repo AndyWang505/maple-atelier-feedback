@@ -1,41 +1,41 @@
-name: 時裝／道具顯示問題
-description: 道具畫錯位置、圖層前後不對、缺圖、顏色不對
-title: "[時裝] "
-labels: ["時裝顯示", "待確認"]
+name: 顯示問題
+description: 道具、名牌、動作、特效或場景畫得不對，或想提供遊戲截圖
+title: "[顯示] "
+labels: ["顯示問題", "待確認"]
 body:
   - type: markdown
     attributes:
       value: |
-        回報前請先在[時裝道具清單](https://github.com/AndyWang505/maple-atelier-feedback/blob/main/data/items.csv)搜尋道具 ID，已經列出的就不用再開。
+        回報前請先查[時裝道具清單](https://github.com/AndyWang505/maple-atelier-feedback/blob/main/data/items.csv)和[場景清單](https://github.com/AndyWang505/maple-atelier-feedback/blob/main/data/scenes.csv)，已經列出的就不用再開；要替「待確認」的道具提供遊戲截圖，也用這張表單。
         **Issue 是公開的，請不要貼 Discord 帳號、email、角色名稱等個人資料；截圖前也請遮掉。**
-  - type: input
-    id: item
+  - type: dropdown
+    id: category
     attributes:
-      label: 道具名稱或 ID
-      description: 不知道 ID 的話填名稱就好
-      placeholder: 例如：聖誕帽 1001036
+      label: 分類
+      options:
+        - 時裝道具
+        - 名牌、勳章、稱號、聊天框
+        - 動作與特效
+        - 場景
     validations:
       required: true
   - type: input
-    id: outfit
+    id: item
     attributes:
-      label: 搭配連結
-      description: 把搭配公開後貼上網址，最容易重現問題（沒有也可以）
-      placeholder: https://maple-atelier.org/outfit/123
+      label: 道具或場景名稱
+      description: 知道道具 ID 的話也可以填 ID
+      placeholder: 例如：聖誕帽 1001036、弓箭手村／市集
+    validations:
+      required: true
   - type: textarea
     id: problem
     attributes:
       label: 哪裡不對
-      description: 例如被頭髮蓋住、位置偏右、少了某個零件
+      description: 例如被頭髮蓋住、位置偏右、少了某個零件；只提供截圖的話，寫「提供截圖」就好
     validations:
       required: true
   - type: textarea
     id: screenshot
     attributes:
-      label: 截圖
-      description: 網站的截圖；有遊戲裡的截圖更好，可以直接拖曳圖片進來
-  - type: dropdown
-    id: browser
-    attributes:
-      label: 瀏覽器
-      options: [Chrome, Edge, Safari, Firefox, 其他]
+      label: 截圖或搭配連結
+      description: 有遊戲裡的截圖最有幫助，可以直接拖曳圖片進來；也可以貼上公開搭配的網址
